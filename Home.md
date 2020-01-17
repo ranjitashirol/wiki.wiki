@@ -1,7 +1,7 @@
 # Engineering exploration
 ## Team 13
 ### Details
-|Sl.no|Name|Roll.no.|
+|Sl.no|Name|Roll.no|
 |----|----|---|
 |1|Ashwin|1302|
 |2|Rohit|1320|
